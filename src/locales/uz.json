@@ -1,0 +1,420 @@
+{
+  "common": {
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "editing": "Tahrirlanmoqda...",
+    "saving": "Saqlanmoqda...",
+    "loading": "Yuklanmoqda...",
+    "actions": "Amallar",
+    "status": "Holat",
+    "search": "Qidirish",
+    "add": "Qo'shish",
+    "delete": "O'chirish",
+    "edit": "Tahrirlash",
+    "success": "Muvaffaqiyatli!",
+    "error": "Xatolik yuz berdi",
+    "create": "Yaratish",
+    "title": "O'quv Markazi",
+    "quick_search": "Modullarni tezkor qidirish...",
+    "not_found": "Ma'lumot topilmadi"
+  },
+  "description": {
+    "dashboard": {
+      "admin": "Barcha markaz boshqaruv modullari ushbu paneldan foydalanish mumkin.",
+      "teacher": "Sizning guruhlaringiz, bugungi darslar va davomatga tezkor kirish.",
+      "student": "O'quv jarayoningizni kuzatib boring va natijalarni ko'ring."
+    },
+    "attendance": {
+      "admin": "To'liq davomat tarixini ko'rish uchun guruh va oyni tanlang."
+    },
+    "groups": {
+      "teacher": "Faqat sizning guruhlaringiz, bugungi darslar va darslar tarixi bu yerda ko'rinadi."
+    },
+    "default": "O'quv markazini boshqarish ishchi muhiti."
+  },
+  "nav": {
+    "dashboard": "Boshqaruv paneli",
+    "course_centers": "O'quv markazlari",
+    "users": "Foydalanuvchilar",
+    "groups": "Guruhlar",
+    "lessons": "Darslar",
+    "students": "Talabalar",
+    "teachers": "O'qituvchilar",
+    "subjects": "Fanlar",
+    "payments": "To'lovlar",
+    "attendance": "Davomat",
+    "notifications": "Xabarnomalar",
+    "profile": "Profil",
+    "logout": "Chiqish"
+  },
+  "lessons": {
+    "title": "Darslar",
+    "description_admin": "Faqat administrator darslarni yaratadi va davomat olinishidan oldin mavzuni belgilaydi.",
+    "description_teacher": "Dars yaratish administrator tomonidan nazorat qilinadi. Ustozlar o'zlariga tayinlangan guruhlar orqali ishlaydilar.",
+    "open_groups_desc": "Bugungi darslar va davomatni ko'rib chiqish uchun guruhlaringizni oching.",
+    "create": "Dars yaratish",
+    "all_lessons": "Barcha darslar",
+    "not_found": "Hali darslar yaratilmagan.",
+    "showing_of": "{{count}} tadan {{total}} ta dars ko'rsatilmoqda",
+    "open_group": "Guruhni ochish",
+    "dialog": {
+      "create_title": "Dars yaratish",
+      "create_desc": "Administrator guruh, sana va mavzuni tanlaydi. Ustozlar keyin darsni o'z guruhlari ro'yxatida ko'radilar.",
+      "group_label": "Guruh",
+      "group_placeholder": "Guruhni tanlang",
+      "topic_label": "Mavzu",
+      "topic_placeholder": "Dars mavzusi"
+    }
+  },
+  "profile": {
+    "title": "Profil sozlamalari",
+    "subtitle": "Hisobingiz va xabarnoma sozlamalarini boshqaring",
+    "info": "Profil ma'lumotlari",
+    "full_name": "To'liq ism",
+    "email": "Elektron pochta",
+    "phone": "Telefon raqami",
+    "role": "Rol",
+    "status": "Holat",
+    "change_password": "Parolni o'zgartirish",
+    "current_password": "Joriy parol",
+    "new_password": "Yangi parol",
+    "confirm_password": "Parolni tasdiqlang",
+    "telegram_title": "Telegram Bot Integratsiyasi",
+    "telegram_desc": "Telegram orqali bildirishnomalar va dars jadvalini oling.",
+    "connected": "Bog'langan",
+    "connect_telegram": "Telegramga bog'lanish",
+    "disconnect_telegram": "Botdan uzish",
+    "enable_alerts": "Bildirishnomalarni yoqish",
+    "disable_alerts": "Bildirishnomalarni o'chirish",
+    "telegram_connected": "Muvaffaqiyatli bog'langan",
+    "parents_name": "Ota-onaning ismi",
+    "parents_phone": "Ota-onaning telefoni",
+    "telegram_bot_info": "Sizning hisobingiz muvaffaqiyatli bog'langan. Barcha muhim xabarlar Telegram orqali yuboriladi.",
+    "disconnect_confirm": "Telegram botni uzishni xohlaysizmi?",
+    "notifications_updated": "Bildirishnoma sozlamalari yangilandi",
+    "telegram_opened": "Telegram bot ochildi. Iltimos, START tugmasini bosing.",
+    "passwords_mismatch": "Parollar mos kelmadi"
+  },
+  "dashboard": {
+    "title": "Boshqaruv paneli",
+    "welcome_admin": "Xush kelibsiz, administrator. Bugun markazda nimalar sodir bo'layotganini ko'ring.",
+    "welcome_teacher": "Xush kelibsiz, ustoz. Bugungi darslar va guruhlaringiz ma'lumotlari.",
+    "welcome_student": "Xush kelibsiz! O'qishlaringizda omad tilaymiz.",
+    "admin": {
+      "title": "Boshqaruv paneli",
+      "subtitle": "Qurilish kursi markazi uchun tahliliy va boshqaruv xulosasi.",
+      "total_students": "Jami o'quvchilar",
+      "total_groups": "Jami guruhlar",
+      "active_lessons": "Faol darslar",
+      "daily_revenue": "Kundalik tushum",
+      "recent_activity": "Oxirgi faollik",
+      "student_growth": "O'quvchilar o'sishi",
+      "revenue": "Tushum"
+    },
+    "teacher": {
+      "title": "Ustoz paneli",
+      "subtitle": "Guruhlaringizni kuzatib boring, davomatni boshqaring va dars rejalarini ko'rib chiqing.",
+      "stats": {
+        "groups": "Mening guruhlarim",
+        "students": "Jami o'quvchilar",
+        "today_lessons": "Bugungi darslar"
+      },
+      "schedule": {
+        "title": "Bugungi darslar jadvali",
+        "subtitle": "Kundalik o'qitish vazifalariga e'tibor qarating",
+        "empty": "Bugun darslar rejalashtirilmagan.",
+        "attendance": "Davomat"
+      },
+      "groups": {
+        "title": "Tayinlangan guruhlar",
+        "subtitle": "Guruh yozuvlariga tezkor kirish",
+        "empty": "Hali guruhlar tayinlanmagan.",
+        "view_all": "Hammasini ko'rish"
+      }
+    },
+    "student": {
+      "title": "Talaba paneli",
+      "subtitle": "Xush kelibsiz! O'quv jarayoningizni kuzatib boring.",
+      "stats": {
+        "my_groups": "Mening guruhlarim",
+        "attendance_rate": "Davomat ko'rsatkichi",
+        "this_month": "Shu oyda",
+        "next_lesson": "Keyingi dars",
+        "debt_label": "Qarz miqdori",
+        "no_upcoming": "Keyingi darslar yo'q"
+      },
+      "next_lesson": {
+        "title": "Navbatdagi dars",
+        "subtitle": "Keyingi darslarni kuzatib boring",
+        "not_scheduled": "Rejalashtirilmagan"
+      },
+      "groups": {
+        "title": "Yozilgan guruhlar",
+        "subtitle": "Faol kurslaringizni boshqaring",
+        "empty": "Siz hali birorta guruhga a'zo emassiz.",
+        "view_all": "Hammasini ko'rish"
+      },
+      "payments": {
+        "title": "To'lovlar tarixi",
+        "subtitle": "Moliyaviy tranzaksiyalaringizni kuzatib boring",
+        "empty": "To'lovlar tarixi topilmadi.",
+        "history": "Tarix"
+      }
+    },
+    "stats": {
+      "total_students": "Jami talabalar",
+      "total_teachers": "Jami ustozlar",
+      "active_groups": "Faol guruhlar",
+      "monthly_revenue": "Oylik tushum",
+      "students_trend": "talabalar",
+      "teachers_trend": "ustozlar",
+      "groups_trend": "guruhlar",
+      "revenue_trend": "shu oyda"
+    },
+    "charts": {
+      "revenue_title": "Tushumlar sharhi",
+      "revenue_desc": "Oylik daromadlar statistikasi",
+      "attendance_title": "Davomat barqarorligi",
+      "attendance_desc": "Haftalik foydalanuvchilar faolligi"
+    },
+    "actions": {
+      "title": "Boshqaruv markazi",
+      "desc": "Asosiy modullarga tezkor kirish",
+      "users": "Foydalanuvchilar",
+      "groups": "Guruhlar boshqaruvi",
+      "payments": "Moliya",
+      "subjects": "Fanlar kutubxonasi"
+    }
+  },
+  "auth": {
+    "welcome": "Xush kelibsiz",
+    "login_title": "Tizimga kirish",
+    "login_desc": "Boshqaruv paneliga kirish uchun ma'lumotlaringizni kiriting",
+    "email": "Email",
+    "password": "Parol",
+    "login_button": "Kirish",
+    "logging_in": "Kirilmoqda...",
+    "invalid_credentials": "Email yoki parol noto'g'ri"
+  },
+  "groups": {
+    "title": "Guruhlar",
+    "description_admin": "Admin guruhlar yaratishi, ustozlarni biriktirishi va har bir o'quv guruhini boshqarishi mumkin.",
+    "description_teacher": "Faqat ushbu ustozga biriktirilgan guruhlar ro'yxati ko'rsatiladi.",
+    "create": "Guruh yaratish",
+    "search_placeholder": "Guruhlarni qidirish...",
+    "my_groups": "Mening guruhlarim",
+    "all_groups": "Barcha guruhlar",
+    "not_found": "Guruhlar topilmadi.",
+    "students_count": "{{count}} talaba",
+    "no_schedule": "Jadval belgilanmagan",
+    "teacher": "Ustoz",
+    "not_assigned": "Tayinlanmagan",
+    "open_group": "Guruhni ochish",
+    "dialog": {
+      "create_title": "Guruh yaratish",
+      "create_desc": "Guruh yaratish faqat admin tomondan amalga oshiriladi va ma'lumotlar bevosita bazaga yuboriladi.",
+      "edit_title": "Guruhni tahrirlash",
+      "edit_desc": "\"{{name}}\" guruhi ma'lumotlarini yangilash.",
+      "delete_title": "Guruhni o'chirish?",
+      "delete_desc": "Rostdan ham \"{{name}}\" guruhini o'chirmoqchimisiz? Bu amalni ortga qaytarib bo'lmaydi.",
+      "name_label": "Guruh nomi",
+      "subject_label": "Fan",
+      "subject_placeholder": "Fanni tanlang",
+      "teacher_label": "Ustoz",
+      "teacher_placeholder": "Ustozni tanlang",
+      "price_label": "Oylik to'lov",
+      "start_date_label": "Boshlanish sanasi",
+      "schedule_label": "Jadval",
+      "schedule_placeholder": "Dush, Chor, Juma / 10:00",
+      "status_label": "Holat"
+    },
+    "status": {
+      "active": "Faol",
+      "upcoming": "Kutilayotgan",
+      "completed": "Yakunlangan"
+    },
+    "detail": {
+      "tabs": {
+        "overview": "Umumiy",
+        "attendance": "Davomat",
+        "history": "Tarix",
+        "lessons": "Darslar",
+        "students": "O'quvchilar"
+      },
+      "header": {
+        "manager": "Mas'ul:",
+        "unassigned": "Tayinlanmagan",
+        "add_student": "O'quvchi qo'shish",
+        "create_lesson": "Dars yaratish"
+      },
+      "overview": {
+        "general": "Umumiy ma'lumot",
+        "subject": "Fan",
+        "price": "Narxi",
+        "start_date": "Boshlanish sanasi",
+        "enrolled": "O'quvchilar soni",
+        "active_learners": "O'quvchilar",
+        "status": "Kurs holati"
+      },
+      "attendance": {
+        "current_month": "Joriy oy davomati",
+        "lessons_count": "{{month}} — {{count}} ta dars",
+        "no_lessons": "Bu oyda darslar mavjud emas",
+        "create_first": "Avval dars yaratishingiz kerak.",
+        "students_table": "O'quvchilar",
+        "topic_empty": "Mavzu belgilanmagan",
+        "present": "Keldi",
+        "absent": "Kelmadi",
+        "grade": "Baho",
+        "no_grade": "Baho yo'q"
+      },
+      "history": {
+        "filters": "Tarix filtrlari",
+        "filter_desc": "Turli davrlar bo'yicha davomat natijalarini ko'ring.",
+        "recent": "Yaqinda",
+        "matrix_title": "Tarixiy yozuvlar",
+        "matrix_desc": "O'quvchilar darsdagi ishtiroki va baholarining umumiy ko'rinishi.",
+        "not_found": "Tanlangan filtr bo'yicha natijalar topilmadi."
+      },
+      "lessons": {
+        "title": "Darslar tarixi",
+        "total": "Jami {{count}} dars",
+        "empty": "Hali darslar yaratilmagan",
+        "unspecified_topic": "Mavzu ko'rsatilmagan"
+      },
+      "students": {
+        "title": "Guruh o'quvchilari",
+        "add": "Qo'shish",
+        "empty": "Hali o'quvchilar yo'q"
+      },
+      "dialogs": {
+        "add_student_title": "Guruhga o'quvchi qo'shish",
+        "add_student_desc": "O'quvchilarni tanlang.",
+        "create_lesson_title": "Yangi dars yaratish",
+        "create_lesson_desc": "Bugun yoki boshqa sana uchun yangi mavzu yarating.",
+        "edit_lesson_title": "Darsni tahrirlash",
+        "delete_lesson_title": "Darsni o'chirish?",
+        "delete_lesson_desc": "Ushbu dars va uning barcha davomat yozuvlari o'chiriladi."
+      }
+    }
+  },
+  "users": {
+    "title": "Foydalanuvchilar",
+    "desc": "Barcha foydalanuvchilarni boshqarish",
+    "add": "Foydalanuvchi qo'shish",
+    "search_placeholder": "Ism yoki telefon orqali qidirish...",
+    "roles": {
+      "all": "Barchasi",
+      "admin": "Admin",
+      "teacher": "Ustoz",
+      "student": "O'quvchi"
+    },
+    "table": {
+      "fullname": "Ism",
+      "phone": "Telefon",
+      "role": "Rol",
+      "status": "Holat",
+      "joined": "Qo'shilgan sanasi",
+      "actions": "Amallar",
+      "showing": "Ko'rsatilmoqda {{count}} ta {{total}} tadan"
+    },
+    "dialog": {
+      "add_title": "Foydalanuvchi qo'shish",
+      "add_desc": "Yangi foydalanuvchi hisobini yaratish",
+      "edit_title": "Foydalanuvchini tahrirlash",
+      "edit_desc": "Ma'lumotlarni yangilash",
+      "delete_title": "Foydalanuvchini o'chirish?",
+      "delete_desc": "Rostdan ham ushbu foydalanuvchini o'chirmoqchimisiz? Bu amalni ortga qaytarib bo'lmaydi.",
+      "full_name": "To'liq ism",
+      "email": "Email",
+      "phone": "Telefon",
+      "password": "Parol",
+      "parents_phone": "Ota-onasi telefoni",
+      "status_active": "Faol",
+      "status_inactive": "Nofaol",
+      "success_title": "Foydalanuvchi yaratildi!",
+      "success_desc": "Profil yaratildi. Havolani talabaga yuboring:",
+      "copy": "Nusxa olish",
+      "copied": "Nusxa olindi!",
+      "tip_title": "FOYDALI MASLAHAT",
+      "tip_desc": "Talaba havola orqali START bossa, botga ulanadi.",
+      "ok": "Tushunarli"
+    }
+  },
+  "subjects": {
+    "title": "Fanlar",
+    "desc": "Barcha fanlarni boshqarish",
+    "add": "Fan qo'shish",
+    "all": "Barcha fanlar ({{count}})",
+    "no_description": "Tavsif mavjud emas",
+    "created_at": "Yaratilgan sana: {{date}}",
+    "dialog": {
+      "add_title": "Yangi fan qo'shish",
+      "add_desc": "Guruhlar uchun yangi fan yarating.",
+      "edit_title": "Fanni tahrirlash",
+      "edit_desc": "Fan ma'lumotlarini yangilash.",
+      "delete_title": "Rostdan ham o'chirmoqchimisiz?",
+      "delete_desc": "\"{{name}}\" fanini o'chirishni istaysizmi? Bu amalni ortga qaytarib bo'lmaydi.",
+      "name": "Nomi",
+      "name_placeholder": "Masalan: Matematika",
+      "description": "Tavsif",
+      "description_placeholder": "Fan haqida qisqacha ma'lumot..."
+    }
+  },
+  "payments": {
+    "title": "To'lovlar",
+    "desc": "Barcha to'lovlarni kuzatish",
+    "export": "Eksport",
+    "record": "To'lovni qayd etish",
+    "page_revenue": "Sahifa tushumi",
+    "history": "To'lovlar tarixi ({{count}})",
+    "no_payments": "To'lovlar yozilmagan",
+    "table": {
+      "student": "O'quvchi",
+      "group": "Guruh",
+      "amount": "Summa",
+      "date": "Sana"
+    }
+  },
+  "attendance": {
+    "title": "Davomat",
+    "desc_admin": "Hisobotni yuklash uchun guruh, oy va yilni tanlang.",
+    "desc_teacher": "Davomat hisobotlari admin panelida boshqariladi. Ustozlar o'z guruh sahifasidan foydalanishadi.",
+    "teacher_hint": "Ustozlar davomatni faqat o'z guruh sahifasidan olishlari mumkin.",
+    "open_groups": "Guruhlarni ochish",
+    "groups_card": "Guruhlar",
+    "select_group": "Guruhni tanlang",
+    "month_filter": "Oylar",
+    "month_desc": "Aniqlash yoki butun tarixni ko'rish.",
+    "show_all": "Barcha tarixni ko'rsatish",
+    "select_year": "Yilni tanlang",
+    "matrix": {
+      "title": "{{name}} / Oylik davomat",
+      "desc": "Talabalar ismlari chapda. Tanlangan oy uchun darslar tarixi gorizontal ravishda o'ngda.",
+      "empty": "Tanlangan guruh, oy va yil uchun davomat ma'lumotlari mavjud emas."
+    }
+  },
+  "notifications": {
+    "title": "Xabarnomalar",
+    "unread_zero": "Barcha xabarnomalar o'qilgan",
+    "unread_one": "{{count}} ta o'qilmagan xabarnoma",
+    "unread_other": "{{count}} ta o'qilmagan xabarnoma",
+    "mark_all_read": "Hammasini o'qilgan deb belgilash",
+    "all": "Barcha xabarnomalar ({{count}})",
+    "none": "Xabarnomalar yo'q"
+  },
+  "months": {
+    "Jan": "Yanvar",
+    "Feb": "Fevral",
+    "Mar": "Mart",
+    "Apr": "Aprel",
+    "May": "May",
+    "Jun": "Iyun",
+    "Jul": "Iyul",
+    "Aug": "Avgust",
+    "Sep": "Sentyabr",
+    "Oct": "Oktyabr",
+    "Nov": "Noyabr",
+    "Dec": "Dekabr"
+  }
+}

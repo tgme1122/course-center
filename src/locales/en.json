@@ -1,0 +1,420 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "editing": "Editing...",
+    "saving": "Saving...",
+    "loading": "Loading...",
+    "actions": "Actions",
+    "status": "Status",
+    "search": "Search",
+    "add": "Add",
+    "delete": "Delete",
+    "edit": "Edit",
+    "success": "Success!",
+    "error": "An error occurred",
+    "create": "Create",
+    "title": "Course Center",
+    "quick_search": "Quick search modules...",
+    "not_found": "No records found"
+  },
+  "description": {
+    "dashboard": {
+      "admin": "All center management modules are available from this panel.",
+      "teacher": "Your groups, today lessons and quick access to attendance.",
+      "student": "Monitor your learning process and see your results."
+    },
+    "attendance": {
+      "admin": "Choose a group and month to review the full attendance history."
+    },
+    "groups": {
+      "teacher": "Only your groups, today lessons and lesson history are visible here."
+    },
+    "default": "Education center management workspace."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "course_centers": "Course Centers",
+    "users": "Users",
+    "groups": "Groups",
+    "lessons": "Lessons",
+    "students": "Students",
+    "teachers": "Teachers",
+    "subjects": "Subjects",
+    "payments": "Payments",
+    "attendance": "Attendance",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "lessons": {
+    "title": "Lessons",
+    "description_admin": "Only admin creates lessons and assigns the topic before attendance is taken.",
+    "description_teacher": "Lesson creation is controlled by admin. Teachers work through their assigned groups.",
+    "open_groups_desc": "Open your groups to review today's lessons and attendance.",
+    "create": "Create Lesson",
+    "all_lessons": "All Lessons",
+    "not_found": "No lessons have been created yet.",
+    "showing_of": "Showing {{count}} of {{total}} lessons",
+    "open_group": "Open group",
+    "dialog": {
+      "create_title": "Create Lesson",
+      "create_desc": "Admin selects the group, date and topic. Teachers will then see the lesson in their group view.",
+      "group_label": "Group",
+      "group_placeholder": "Choose group",
+      "topic_label": "Topic",
+      "topic_placeholder": "Lesson topic"
+    }
+  },
+  "profile": {
+    "title": "Profile Settings",
+    "subtitle": "Manage your account and notification preferences",
+    "info": "Profile Information",
+    "full_name": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "role": "Role",
+    "status": "Status",
+    "change_password": "Change Password",
+    "current_password": "Current Password",
+    "new_password": "New Password",
+    "confirm_password": "Confirm New Password",
+    "telegram_title": "Telegram Integration",
+    "telegram_desc": "Receive instant class notifications and daily schedules via Telegram.",
+    "connected": "Connected",
+    "connect_telegram": "Connect Telegram",
+    "disconnect_telegram": "Disconnect Bot",
+    "enable_alerts": "Enable Alerts",
+    "disable_alerts": "Disable Alerts",
+    "telegram_connected": "Successfully Connected",
+    "parents_name": "Parent's Name",
+    "parents_phone": "Parent's Phone",
+    "telegram_bot_info": "Your account is successfully linked. All important notifications will be sent to your Telegram.",
+    "disconnect_confirm": "Are you sure you want to disconnect the Telegram bot?",
+    "notifications_updated": "Notification settings updated",
+    "telegram_opened": "Telegram bot opened. Please click START.",
+    "passwords_mismatch": "Passwords do not match"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome_admin": "Welcome back, manager. Here is what's happening today.",
+    "welcome_teacher": "Welcome back, teacher. Here are your groups and lessons for today.",
+    "welcome_student": "Welcome back! Good luck with your studies.",
+    "admin": {
+      "title": "Control Center",
+      "subtitle": "Analytical and management overview of the Course Center.",
+      "total_students": "Total Students",
+      "total_groups": "Total Groups",
+      "active_lessons": "Active Lessons",
+      "daily_revenue": "Daily Revenue",
+      "recent_activity": "Recent Activity",
+      "student_growth": "Student Growth",
+      "revenue": "Revenue"
+    },
+    "teacher": {
+      "title": "Teacher Panel",
+      "subtitle": "Track your groups, manage attendance, and review lesson plans.",
+      "stats": {
+        "groups": "My Groups",
+        "students": "Total Students",
+        "today_lessons": "Today's Lessons"
+      },
+      "schedule": {
+        "title": "Today's Schedule",
+        "subtitle": "Focus on your daily teaching tasks",
+        "empty": "No lesson is scheduled for today.",
+        "attendance": "Attendance"
+      },
+      "groups": {
+        "title": "Assigned Groups",
+        "subtitle": "Quick access to group records",
+        "empty": "No groups assigned yet.",
+        "view_all": "View all"
+      }
+    },
+    "student": {
+      "title": "Student Dashboard",
+      "subtitle": "Welcome back student! Track your learning journey.",
+      "stats": {
+        "my_groups": "My Groups",
+        "attendance_rate": "Attendance Rate",
+        "this_month": "This month",
+        "next_lesson": "Next Lesson",
+        "debt_label": "Outstanding Debt",
+        "no_upcoming": "No upcoming sessions"
+      },
+      "next_lesson": {
+        "title": "Up Next",
+        "subtitle": "Stay tuned for next sessions",
+        "not_scheduled": "Not scheduled"
+      },
+      "groups": {
+        "title": "Enrolled Groups",
+        "subtitle": "Manage your active courses",
+        "empty": "You are not enrolled in any groups.",
+        "view_all": "View all"
+      },
+      "payments": {
+        "title": "Payment History",
+        "subtitle": "Track your financial transactions",
+        "empty": "No payment records found.",
+        "history": "History"
+      }
+    },
+    "stats": {
+      "total_students": "Total Students",
+      "total_teachers": "Total Teachers",
+      "active_groups": "Active Groups",
+      "monthly_revenue": "Monthly Revenue",
+      "students_trend": "students",
+      "teachers_trend": "teachers",
+      "groups_trend": "groups",
+      "revenue_trend": "this month"
+    },
+    "charts": {
+      "revenue_title": "Revenue Overview",
+      "revenue_desc": "Insight into monthly earnings",
+      "attendance_title": "Attendance Stability",
+      "attendance_desc": "Weekly user engagement"
+    },
+    "actions": {
+      "title": "Management Control Center",
+      "desc": "Quick access to essential modules",
+      "users": "User Directory",
+      "groups": "Group Manager",
+      "payments": "Financials",
+      "subjects": "Subject Library"
+    }
+  },
+  "auth": {
+    "welcome": "Welcome Back",
+    "login_title": "Sign In",
+    "login_desc": "Enter your credentials to access the dashboard",
+    "email": "Email",
+    "password": "Password",
+    "login_button": "Log In",
+    "logging_in": "Logging in...",
+    "invalid_credentials": "Invalid email or password"
+  },
+  "groups": {
+    "title": "Groups",
+    "description_admin": "Admin can create groups, assign teachers and manage every learning group.",
+    "description_teacher": "Only groups assigned to this teacher are listed here.",
+    "create": "Create Group",
+    "search_placeholder": "Search groups...",
+    "my_groups": "My Groups",
+    "all_groups": "All Groups",
+    "not_found": "No groups found.",
+    "students_count": "{{count}} students",
+    "no_schedule": "Schedule not set",
+    "teacher": "Teacher",
+    "not_assigned": "Not assigned",
+    "open_group": "Open Group",
+    "dialog": {
+      "create_title": "Create Group",
+      "create_desc": "Group creation is handled only by admin and is sent directly to the existing backend.",
+      "edit_title": "Edit Group",
+      "edit_desc": "Update the details of \"{{name}}\".",
+      "delete_title": "Delete Group?",
+      "delete_desc": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
+      "name_label": "Group name",
+      "subject_label": "Subject",
+      "subject_placeholder": "Choose subject",
+      "teacher_label": "Teacher",
+      "teacher_placeholder": "Choose teacher",
+      "price_label": "Monthly price",
+      "start_date_label": "Start date",
+      "schedule_label": "Schedule",
+      "schedule_placeholder": "Mon, Wed, Fri / 10:00",
+      "status_label": "Status"
+    },
+    "status": {
+      "active": "Active",
+      "upcoming": "Upcoming",
+      "completed": "Completed"
+    },
+    "detail": {
+      "tabs": {
+        "overview": "Overview",
+        "attendance": "Attendance",
+        "history": "History",
+        "lessons": "Lessons",
+        "students": "Students"
+      },
+      "header": {
+        "manager": "Manager:",
+        "unassigned": "Unassigned",
+        "add_student": "Add Student",
+        "create_lesson": "Create Lesson"
+      },
+      "overview": {
+        "general": "General Info",
+        "subject": "Base Subject",
+        "price": "Price Mode",
+        "start_date": "Start Date",
+        "enrolled": "Enrolled Students",
+        "active_learners": "Active Learners",
+        "status": "Course Status"
+      },
+      "attendance": {
+        "current_month": "Current Month Attendance",
+        "lessons_count": "{{month}} — {{count}} lessons",
+        "no_lessons": "No lessons in this month",
+        "create_first": "You need to create a lesson first.",
+        "students_table": "Students",
+        "topic_empty": "Unspecified topic",
+        "present": "Present",
+        "absent": "Absent",
+        "grade": "Grade",
+        "no_grade": "No grade"
+      },
+      "history": {
+        "filters": "History Filters",
+        "filter_desc": "Review attendance records across different periods.",
+        "recent": "Recent",
+        "matrix_title": "Historical Records",
+        "matrix_desc": "Comprehensive view of student participation and grades.",
+        "not_found": "No records found for the selected filter."
+      },
+      "lessons": {
+        "title": "Lesson History",
+        "total": "Total {{count}} lessons",
+        "empty": "No lessons created yet",
+        "unspecified_topic": "Unspecified Topic"
+      },
+      "students": {
+        "title": "Enrolled Students",
+        "add": "Add",
+        "empty": "No students enrolled yet"
+      },
+      "dialogs": {
+        "add_student_title": "Add Students to Group",
+        "add_student_desc": "Select students to assign to this group.",
+        "create_lesson_title": "Create New Lesson",
+        "create_lesson_desc": "Create a new topic for today or another date.",
+        "edit_lesson_title": "Edit Lesson",
+        "delete_lesson_title": "Delete Lesson?",
+        "delete_lesson_desc": "This will permanently delete the lesson and all its attendance records."
+      }
+    }
+  },
+  "users": {
+    "title": "Users Management",
+    "desc": "Manage all users in the system",
+    "add": "Add User",
+    "search_placeholder": "Search by name or phone...",
+    "roles": {
+      "all": "All",
+      "admin": "Admin",
+      "teacher": "Teacher",
+      "student": "Student"
+    },
+    "table": {
+      "fullname": "Name",
+      "phone": "Phone",
+      "role": "Role",
+      "status": "Status",
+      "joined": "Joined",
+      "actions": "Actions",
+      "showing": "Showing {{count}} of {{total}} users"
+    },
+    "dialog": {
+      "add_title": "Add User",
+      "add_desc": "Create a new user account.",
+      "edit_title": "Edit User",
+      "edit_desc": "Update user details.",
+      "delete_title": "Delete User?",
+      "delete_desc": "Are you sure you want to delete this user? This action cannot be undone.",
+      "full_name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "password": "Password",
+      "parents_phone": "Parents phone",
+      "status_active": "Active",
+      "status_inactive": "Inactive",
+      "success_title": "User Created Successfully!",
+      "success_desc": "Profile for <b>{{name}}</b> created. Please send this link to the student:",
+      "copy": "Copy",
+      "copied": "Telegram link copied!",
+      "tip_title": "PRO TIP",
+      "tip_desc": "When the student visits this link and presses START, they'll be connected to the bot automatically.",
+      "ok": "Got it"
+    }
+  },
+  "subjects": {
+    "title": "Subjects",
+    "desc": "Manage all subjects",
+    "add": "Add Subject",
+    "all": "All Subjects ({{count}})",
+    "no_description": "No description",
+    "created_at": "Created {{date}}",
+    "dialog": {
+      "add_title": "Add New Subject",
+      "add_desc": "Create a new subject to assign to groups.",
+      "edit_title": "Edit Subject",
+      "edit_desc": "Update subject information.",
+      "delete_title": "Are you absolutely sure?",
+      "delete_desc": "This will permanently delete the subject \"{{name}}\". This action cannot be undone.",
+      "name": "Name",
+      "name_placeholder": "e.g. Mathematics",
+      "description": "Description",
+      "description_placeholder": "Brief description of the subject..."
+    }
+  },
+  "payments": {
+    "title": "Payments",
+    "desc": "Track all payments",
+    "export": "Export",
+    "record": "Record Payment",
+    "page_revenue": "Page Revenue",
+    "history": "Payment History ({{count}})",
+    "no_payments": "No payments recorded",
+    "table": {
+      "student": "Student",
+      "group": "Group",
+      "amount": "Amount",
+      "date": "Date"
+    }
+  },
+  "attendance": {
+    "title": "Attendance",
+    "desc_admin": "Select a group, month and year to load a report.",
+    "desc_teacher": "Attendance reports are managed in the admin panel. Teachers work from their group page.",
+    "teacher_hint": "Teachers can take attendance only inside their own group page. Open your groups to continue.",
+    "open_groups": "Open Groups",
+    "groups_card": "Groups",
+    "select_group": "Select a group",
+    "month_filter": "Month Filter",
+    "month_desc": "Select a specific month or show the entire history.",
+    "show_all": "Show All History",
+    "select_year": "Select year",
+    "matrix": {
+      "title": "{{name}} / Monthly Attendance",
+      "desc": "Student names stay on the left. The lesson history for the selected month scrolls horizontally on the right.",
+      "empty": "No attendance data exists for the selected group, month and year."
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "unread_zero": "All notifications read",
+    "unread_one": "{{count}} unread notification",
+    "unread_other": "{{count}} unread notifications",
+    "mark_all_read": "Mark all as read",
+    "all": "All Notifications ({{count}})",
+    "none": "No notifications"
+  },
+  "months": {
+    "Jan": "Jan",
+    "Feb": "Feb",
+    "Mar": "Mar",
+    "Apr": "Apr",
+    "May": "May",
+    "Jun": "Jun",
+    "Jul": "Jul",
+    "Aug": "Aug",
+    "Sep": "Sep",
+    "Oct": "Oct",
+    "Nov": "Nov",
+    "Dec": "Dec"
+  }
+}

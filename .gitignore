@@ -1,0 +1,84 @@
+# ========================
+# Node.js & Package Manager
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ========================
+# Vite / Build output
+# ========================
+dist/
+dist-ssr/
+*.local
+
+# ========================
+# Environment variables
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# ========================
+# IDE & Editor files
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+Thumbs.db
+
+# ========================
+# Logs & Temporary files
+# ========================
+logs/
+*.log
+tmp/
+temp/
+
+# ========================
+# Testing & Coverage
+# ========================
+coverage/
+*.lcov
+.nyc_output/
+
+# ========================
+# TypeScript & Vite cache
+# ========================
+.tscache/
+.vite/
+vite.config.ts.timestamp-*
+
+# ========================
+# Optional: if you use ESLint / Prettier cache
+# ========================
+.eslintcache
+.stylelintcache
+.prettier-cache
+
+# ========================
+# MacOS & Windows specific
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Optional: if you use Docker or other tools
+# ========================
+.docker/
+.dockerignore
+
+# ========================
+# If you ever add Playwright / Cypress
+# ========================
+test-results/
+playwright-report/
